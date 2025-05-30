@@ -1,7 +1,7 @@
 Deploy open-source large language models (LLMs) as secure, containerized REST APIs with observability, CI/CD, and AWS-native infrastructure provisioning.
 
 
-## 🔧 Features
+##  Features
 - FastAPI-based REST API for LLM inference
 - Docker + ECS Fargate + AWS CDK deployment
 - GitHub Actions CI/CD workflow
@@ -9,7 +9,7 @@ Deploy open-source large language models (LLMs) as secure, containerized REST AP
 - Secrets management via GitHub and IAM
 
 
-## 📦 Stack
+##  Stack
 - FastAPI + HuggingFace Transformers
 - AWS CDK (TypeScript)
 - ECS Fargate + ECR + IAM + CloudWatch
@@ -18,12 +18,12 @@ Deploy open-source large language models (LLMs) as secure, containerized REST AP
 - Prometheus / Grafana (optional for local metrics)
 
 
-## 🚀 Getting Started
+##  Getting Started
 
 
 1. Clone the repo:
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/llm-deployer-kit.git
+git clone https://github.com/valenti1234/llm-deployer-kit.git
 cd llm-deployer-kit
 ```
 
@@ -53,7 +53,7 @@ aws ecr get-login-password | docker login --username AWS --password-stdin [ACCOU
 5. Access FastAPI endpoint via ECS load balancer.
 
 
-## 🧠 Roadmap
+##  Roadmap
 - [ ] Add SageMaker endpoint integration
 - [ ] Add PEFT fine-tuning support
 - [ ] Add support for Bedrock deployment
